@@ -1,0 +1,47 @@
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.venv/
+env/
+*.joblib
+*.pkl
+
+# Node.js
+node_modules/
+dist/
+build/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Supabase and secrets
+supabase/.temp/
+service_role_key.txt
+
+# Uploaded documents
+uploads/
+temp/
+processed_results/
+
+# ML datasets containing private student data
+ai-ml/datasets/private/
+ai-ml/datasets/raw/
